@@ -276,3 +276,7 @@ Bu bir öğrenme reposudur. Hata veya iyileştirme önerilerin varsa:
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bahattinyunus)
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
