@@ -19,7 +19,7 @@
 
 ---
 
-## � Bu Repo Hakkında
+## • Bu Repo Hakkında
 
 Bu repo, x86-64 Assembly dilini sıfırdan öğrenme yolculuğumu belgeler. Her bölüm, teorik açıklamalar ve çalışan kod örnekleri içerir. Amaç: "low-level" programlamayı gerçekten anlamak — CPU'nun nasıl çalıştığını, hafızanın nasıl yönetildiğini ve işletim sisteminin Assembly koduyla nasıl etkileşime girdiğini kavramak.
 
@@ -74,7 +74,7 @@ link program.obj /subsystem:console /entry:_start
 
 ---
 
-## � Bölümler
+## • Bölümler
 
 ### [00 - Temel Kavramlar](./00_Basics/)
 - CPU register'ları (RAX, RBX, RCX, RDX, RSI, RDI, RSP, RBP)
@@ -172,7 +172,7 @@ exit     60      Process'i sonlandır
 
 ---
 
-## � Repo Yapısı
+## • Repo Yapısı
 
 ```
 Assembly-Learning-Journey/
@@ -243,7 +243,7 @@ strace ./program
 
 ---
 
-## � Önerilen Kaynaklar
+## • Önerilen Kaynaklar
 
 - 📕 **[Intel Software Developer Manuals](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html)** - Resmi referans
 - 📗 **[NASM Documentation](https://www.nasm.us/doc/)** - NASM resmi dökümantasyonu
